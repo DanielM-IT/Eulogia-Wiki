@@ -11,7 +11,7 @@ DOCS_DIR = ROOT / "docs" / "enchantments"
 ITEMS_DIR = ROOT / "docs" / "assets" / "items"
 ENCHANT_ICONS_DIR = ROOT / "docs" / "assets" / "enchantments"
 
-EXPECTED_TOTAL = 160
+EXPECTED_TOTAL = 163
 CATEGORY_CONFIG = [
     ("Armor", "Armour", 40),
     ("Weapon", "Weapon", 41),
@@ -22,6 +22,7 @@ CATEGORY_CONFIG = [
     ("Shield", "Shields", 4),
     ("Elytra", "Elytra", 4),
     ("Universal", "Universal", 7),
+    ("Backpack", "Backpacks", 3),
 ]
 
 TARGETS = {
@@ -45,6 +46,7 @@ TARGETS = {
     "flint_and_steel": ("Flint and Steel", "flint_and_steel.webp", "🔥"),
     "elytra": ("Elytra", "elytra.webp", "🪽"),
     "mace": ("Mace", "mace.webp", "🔨"),
+    "backpack": ("Backpack", "backpack.webp", "🎒"),
 }
 
 ITEM_PAGE_CONFIG = [
@@ -68,6 +70,7 @@ ITEM_PAGE_CONFIG = [
     ("flint_and_steel", "Flint and Steel", "flint-and-steel.md"),
     ("fishing_rod", "Fishing Rod", "fishing-rod.md"),
     ("shield", "Shield", "shield.md"),
+    ("backpack", "Backpack", "backpack.md"),
 ]
 
 HIDDEN_COMPATIBILITY_TARGETS = {"brush", "flint_and_steel"}
@@ -193,7 +196,8 @@ def render_targets(raw_targets: str, asset_prefix: str) -> str:
 
 
 def render_compatibility(row: dict[str, str], asset_prefix: str) -> str:
-    if row["Category"] == "Universal":
+    # Two curses only fit weapons and tools, so the badge needs every kind of equipment (backpacks aside).
+    if row["Category"] == "Universal" and set(TARGETS) - {"backpack"} <= set(targets_for(row)):
         return '<span class="universal-compat" title="Compatible with all eligible items">∞ All Items</span>'
     return render_targets(row["Targets"], asset_prefix)
 
@@ -269,6 +273,7 @@ def complete_page(rows: list[dict[str, str]]) -> str:
         ("Shields", {"Shield"}),
         ("Elytra", {"Elytra"}),
         ("Universal", {"Universal"}),
+        ("Backpacks", {"Backpack"}),
     ]
     sections = [
         "# Complete Enchantment List", "",
@@ -322,7 +327,7 @@ Eulogia contains **{len(rows)} validated custom enchantments**.
 
 ## Browse the catalogue
 
-The [Complete Enchantment List](list.md) shows all 160 enchantments and their compatible equipment.
+The [Complete Enchantment List](list.md) shows all {len(rows)} enchantments and their compatible equipment.
 
 ## Browse by item
 
@@ -333,6 +338,7 @@ For equipment building, use the item-specific pages. Each page contains only enc
 - [Tools](tools.md)
 - [Fishing Rod](items/fishing-rod.md)
 - [Shield](items/shield.md)
+- [Backpack](items/backpack.md)
 
 !!! info "Custom-enchantment limit"
     An eligible item may contain no more than five Eulogia custom enchantments. Vanilla enchantments do not consume those five custom-enchantment slots.

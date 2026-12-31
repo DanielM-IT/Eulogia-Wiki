@@ -1,161 +1,164 @@
-﻿Category,ID,Name,Summary,Incompatible With,Max Level,Compatible Items,Targets,Source Path
-Armor,adrenaline,Adrenaline,Crossing below 25% ordinary health from combat damage grants 30% movement speed for seven seconds.,—,I,👖,leggings,armor/leggings/adrenaline.yml
-Armor,aspect_of_the_enderman,Aspect of the Enderman,Increases block-interaction reach by 1 / 2 / 3 blocks while preserving line of sight and protection checks.,—,III,🥋 🪽,"chestplate, elytra",armor/chest_or_elytra/aspect_of_the_enderman.yml
-Armor,berserker_plate,Berserker Plate,Direct damage scales continuously with missing health up to 10% / 20% / 30%.,—,III,🥋,chestplate,armor/chestplate/berserker_plate.yml
-Armor,block_breather,Block Breather,Has a 25% / 50% / 75% chance to ignore a suffocation-damage event.,—,III,🪖,helmet,armor/helmet/block_breather.yml
-Armor,cognition,Cognition,Reduces the displayed vanilla anvil XP cost by 10% / 20% / 30%.,—,III,🪖,helmet,armor/helmet/cognition.yml
-Armor,counterstrike,Counterstrike,Qualifying combat damage stores one direct-attack bonus of 10% / 15% / 20%.,—,III,🥋,chestplate,armor/chestplate/counterstrike.yml
-Armor,curse_of_hunger,Curse of Hunger,Increases ordinary exhaustion accumulation by 50%.,—,I,🪖,helmet,armor/helmet/curse_of_hunger.yml
-Armor,darkness_cloak,Darkness Cloak,Eligible melee contact has a 5% / 7.5% / 10% chance to apply Darkness.,—,III,🥋 🪽,"chestplate, elytra",armor/chest_or_elytra/darkness_cloak.yml
-Armor,deflect,Deflect,Has a 3% / 5% / 7% chance to completely negate a qualifying original incoming attack.,—,III,🥋,chestplate,armor/chestplate/deflect.yml
-Armor,dragonhide,Dragonhide,Has a 10% / 15% / 20% chance to reduce a qualifying hit by 15% / 20% / 25%.,—,III,🥋,chestplate,armor/chestplate/dragonhide.yml
-Armor,elemental_protection,Elemental Protection,Reduces qualifying magical and elemental damage by 10% / 15% / 20%.,—,III,🥾,boots,armor/boots/elemental_protection.yml
-Armor,feather_step,Feather Step,"Prevents trampling farmland, turtle eggs and similar fragile blocks.",—,I,🥾,boots,armor/boots/feather_step.yml
-Armor,fire_shield,Fire Shield,Eligible melee contact has a 5% / 7.5% / 10% chance to ignite the attacker for 2 / 3 / 4 seconds.,—,III,🥋 🪽,"chestplate, elytra",armor/chest_or_elytra/fire_shield.yml
-Armor,focal,Focal,Deals 4% / 6% / 8% more direct damage when exactly one visible qualifying enemy is nearby and is the target.,—,III,🪖,helmet,armor/helmet/focal.yml
-Armor,fortitude,Fortitude,Increases qualifying original direct-attack damage by 2% / 4% / 6%.,—,III,👖,leggings,armor/leggings/fortitude.yml
-Armor,frost_ward,Frost Ward,Eligible melee contact has a 5% / 7.5% / 10% chance to slow and freeze the attacker.,—,III,🥋 🪽,"chestplate, elytra",armor/chest_or_elytra/frost_ward.yml
-Armor,grounded_heal,Grounded Heal,"While sneaking outside combat, restores one health every 4 / 3 / 2 seconds.",—,III,🥾,boots,armor/boots/grounded_heal.yml
-Armor,hard_worker,Hard Worker,Increases EcoJobs job XP by 5% / 10% / 15%.,—,III,🪖,helmet,armor/helmet/hard_worker.yml
-Armor,hardened,Hardened,Qualifying combat damage has a 10% / 15% / 20% chance to grant Resistance I for 3 / 4 / 5 seconds.,—,III,🥋 🪽,"chestplate, elytra",armor/chest_or_elytra/hardened.yml
-Armor,insulate,Insulate,"Reduces fire, burning and lava damage by 10% / 20% / 30%.",—,III,🥋,chestplate,armor/chestplate/insulate.yml
-Armor,iron_will,Iron Will,Reduces eligible incoming damage by 10% / 15% / 20% while below 25% maximum health.,—,III,👖,leggings,armor/leggings/iron_will.yml
-Armor,lava_walker,Lava Walker,Temporarily converts eligible surface lava into magma in a 2 / 3 / 4 block radius.,—,III,🥾,boots,armor/boots/lava_walker.yml
-Armor,leaping,Leaping,"Grants Jump Boost I, primarily allowing fences and similar 1.5-block obstacles to be cleared.",—,I,🥾,boots,armor/boots/leaping.yml
-Armor,leech,Leech,"Valid direct melee kills heal one health, with a one-second cooldown.",—,I,👖,leggings,armor/leggings/leech.yml
-Armor,mindforge,Mindforge,Increases ordinary Minecraft XP by 5% / 10% / 15%.,—,III,🪖,helmet,armor/helmet/mindforge.yml
-Armor,mindshield,Mindshield,Reduces Poison and Wither tick damage by 20% / 35% / 50%.,—,III,🪖,helmet,armor/helmet/mindshield.yml
-Armor,night_vision,Night Vision,Grants Night Vision while the helmet is equipped.,—,I,🪖,helmet,armor/helmet/night_vision.yml
-Armor,nourishment,Nourishment,Increases hunger and saturation restored by food by 10% / 20% / 30%.,—,III,🥋,chestplate,armor/chestplate/nourishment.yml
-Armor,padded,Padded,Reduces qualifying direct projectile damage by 10% / 15% / 20%.,—,III,🪖,helmet,armor/helmet/padded.yml
-Armor,regrowth,Regrowth,"Outside combat, restores one health every 6 / 4 / 3 seconds.",—,III,🥋 🪽,"chestplate, elytra",armor/chest_or_elytra/regrowth.yml
-Armor,reinforced,Reinforced,Adds one armour toughness while equipped in the correct slot.,—,I,🪖 🥋 👖 🥾 🪽,"helmet, chestplate, leggings, boots, elytra",armor/shared/reinforced.yml
-Armor,saturation,Saturation,Periodically restores hidden saturation while the wearer is already well fed.,—,I,🪖,helmet,armor/helmet/saturation.yml
-Armor,stamina,Stamina,Reduces sprinting exhaustion by 10% / 20% / 30%.,—,III,🥋,chestplate,armor/chestplate/stamina.yml
-Armor,steadfast,Steadfast,Reduces explosion damage by 10% / 20% / 30% and explosion knockback by 25% / 50% / 75%.,—,III,🥋,chestplate,armor/chestplate/steadfast.yml
-Armor,steady,Steady,Grants 5% / 10% / 15% ordinary knockback resistance.,—,III,👖,leggings,armor/leggings/steady.yml
-Armor,sustenance,Sustenance,"Outside combat, restores one visible hunger point every 30 seconds while walking.",—,I,👖,leggings,armor/leggings/sustenance.yml
-Armor,swiftness,Swiftness,Increases movement speed by 5% / 10% / 15%.,—,III,🥾,boots,armor/boots/swiftness.yml
-Armor,venom_plating,Venom Plating,Eligible melee contact has a 5% / 7.5% / 10% chance to apply Poison I for 3 / 4 / 5 seconds.,—,III,🥋,chestplate,armor/chestplate/venom_plating.yml
-Armor,vitality,Vitality,Adds two hearts of maximum health while equipped in the correct slot.,—,I,🪖 🥋 👖 🥾 🪽,"helmet, chestplate, leggings, boots, elytra",armor/shared/vitality.yml
-Armor,water_breathing,Water Breathing,Grants Water Breathing while the helmet is equipped.,—,I,🪖,helmet,armor/helmet/water_breathing.yml
-Weapon,abrasion,Abrasion,Damages one random eligible armour piece by 1 / 2 additional durability.,—,II,⚔️ 🪓,"sword, axe",mainhand/melee/abrasion.yml
-Weapon,backswing,Backswing,A qualifying missed swing stores 10% / 15% / 20% bonus damage for the next axe hit within two seconds.,—,III,🪓,axe,mainhand/axe/backswing.yml
-Weapon,bane_of_netherspawn,Bane of Netherspawn,Deals 20% more direct damage to configured Nether-origin creatures.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/bane_of_netherspawn.yml
+Category,ID,Name,Summary,Incompatible With,Max Level,Compatible Items,Targets,Source Path
+Armor,adrenaline,Adrenaline,"Dropping below 25% health in combat makes you 30% faster for 7 seconds, at most once every 30 seconds.",—,I,👖,leggings,armour/leggings/adrenaline.yml
+Armor,aspect_of_the_enderman,Aspect of the Enderman,Increases block-interaction reach by 1 / 2 / 3 blocks while preserving line of sight and protection checks.,—,III,🥋 🪽,"chestplate, elytra",armour/chest_or_elytra/aspect_of_the_enderman.yml
+Armor,berserker_plate,Berserker Plate,Direct damage scales continuously with missing health up to 10% / 20% / 30%.,—,III,🥋,chestplate,armour/chestplate/berserker_plate.yml
+Armor,block_breather,Block Breather,Has a 25% / 50% / 75% chance to ignore damage from being stuck in a block.,—,III,🪖,helmet,armour/helmet/block_breather.yml
+Armor,cognition,Cognition,"Reduces an anvil job's level cost by 10% / 20% / 30%, custom enchants included, rounded to the nearest level.",—,III,🪖,helmet,armour/helmet/cognition.yml
+Armor,counterstrike,Counterstrike,"Being hit in combat adds 10% / 15% / 20% to your next hit or arrow within 5 seconds, at most once every 8 seconds.",—,III,🥋,chestplate,armour/chestplate/counterstrike.yml
+Armor,curse_of_hunger,Curse of Hunger,Makes you hungry 50% faster.,—,I,🪖,helmet,armour/helmet/curse_of_hunger.yml
+Armor,darkness_cloak,Darkness Cloak,"Enemies that hit you in melee have a 5% / 7.5% / 10% chance to get Darkness, for 2 / 3 / 4 seconds on mobs and 1 / 1.5 / 2 seconds on players.",—,III,🥋 🪽,"chestplate, elytra",armour/chest_or_elytra/darkness_cloak.yml
+Armor,deflect,Deflect,Has a 3% / 5% / 7% chance to block an attack completely.,—,III,🥋,chestplate,armour/chestplate/deflect.yml
+Armor,dragonhide,Dragonhide,Has a 10% / 15% / 20% chance to reduce a hit by 15% / 20% / 25%.,—,III,🥋,chestplate,armour/chestplate/dragonhide.yml
+Armor,elemental_protection,Elemental Protection,Reduces magic and elemental damage by 10% / 15% / 20%.,—,III,🥾,boots,armour/boots/elemental_protection.yml
+Armor,feather_step,Feather Step,"Prevents trampling farmland and turtle eggs, and stops big dripleaf from tipping under you unless you sneak.",—,I,🥾,boots,armour/boots/feather_step.yml
+Armor,fire_shield,Fire Shield,Enemies that hit you in melee have a 5% / 7.5% / 10% chance to burn for 2 / 3 / 4 seconds.,—,III,🥋 🪽,"chestplate, elytra",armour/chest_or_elytra/fire_shield.yml
+Armor,focal,Focal,Deals 4% / 6% / 8% more damage when your target is the only enemy you can see nearby.,—,III,🪖,helmet,armour/helmet/focal.yml
+Armor,fortitude,Fortitude,Your own hits deal 2% / 4% / 6% more damage.,—,III,👖,leggings,armour/leggings/fortitude.yml
+Armor,frost_ward,Frost Ward,"Enemies that hit you in melee have a 5% / 7.5% / 10% chance to get Slowness I and freeze for 2 / 3 / 4 seconds (shorter on players, elites and bosses).",—,III,🥋 🪽,"chestplate, elytra",armour/chest_or_elytra/frost_ward.yml
+Armor,grounded_heal,Grounded Heal,"While sneaking on solid ground outside combat, restores 1 health (half a heart) every 4 / 3 / 2 seconds.",—,III,🥾,boots,armour/boots/grounded_heal.yml
+Armor,hard_worker,Hard Worker,Gives 5% / 10% / 15% more profession XP.,—,III,🪖,helmet,armour/helmet/hard_worker.yml
+Armor,hardened,Hardened,"Being hit in combat has a 10% / 15% / 20% chance to give you Resistance I for 3 / 4 / 5 seconds, at most once every 12 seconds.",—,III,🥋 🪽,"chestplate, elytra",armour/chest_or_elytra/hardened.yml
+Armor,insulate,Insulate,"Reduces fire, burning and lava damage by 10% / 20% / 30%.",—,III,🥋,chestplate,armour/chestplate/insulate.yml
+Armor,iron_will,Iron Will,Reduces damage by 10% / 15% / 20% while you are below 25% health.,—,III,👖,leggings,armour/leggings/iron_will.yml
+Armor,lava_walker,Lava Walker,"Turns the lava around your feet into magma for a short time, in a 2 / 3 / 4 block radius.",—,III,🥾,boots,armour/boots/lava_walker.yml
+Armor,leaping,Leaping,"Grants Jump Boost I, primarily allowing fences and similar 1.5-block obstacles to be cleared.",—,I,🥾,boots,armour/boots/leaping.yml
+Armor,leech,Leech,"Killing an enemy in melee heals 1 health (half a heart), at most once a second.",—,I,👖,leggings,armour/leggings/leech.yml
+Armor,mindforge,Mindforge,Gives 5% / 10% / 15% more vanilla XP.,—,III,🪖,helmet,armour/helmet/mindforge.yml
+Armor,mindshield,Mindshield,Reduces Poison and Wither tick damage by 20% / 35% / 50%.,—,III,🪖,helmet,armour/helmet/mindshield.yml
+Armor,night_vision,Night Vision,Grants Night Vision while the helmet is equipped.,—,I,🪖,helmet,armour/helmet/night_vision.yml
+Armor,nourishment,Nourishment,Increases hunger and saturation restored by food by 10% / 20% / 30%.,—,III,🥋,chestplate,armour/chestplate/nourishment.yml
+Armor,padded,Padded,Reduces damage from arrows and other projectiles by 10% / 15% / 20%.,—,III,🪖,helmet,armour/helmet/padded.yml
+Armor,regrowth,Regrowth,"Outside combat, restores one health every 6 / 4 / 3 seconds.",—,III,🥋 🪽,"chestplate, elytra",armour/chest_or_elytra/regrowth.yml
+Armor,reinforced,Reinforced,"Adds one armour toughness while equipped in the correct slot, up to Minecraft's limit of 20 in total.",—,I,🪖 🥋 👖 🥾 🪽,"helmet, chestplate, leggings, boots, elytra",armour/shared/reinforced.yml
+Armor,saturation,Saturation,Periodically restores hidden saturation while the wearer is already well fed.,—,I,🪖,helmet,armour/helmet/saturation.yml
+Armor,stamina,Stamina,Reduces sprinting exhaustion by 10% / 20% / 30%.,—,III,🥋,chestplate,armour/chestplate/stamina.yml
+Armor,steadfast,Steadfast,Reduces explosion damage by 10% / 20% / 30% and explosion knockback by 25% / 50% / 75%.,—,III,🥋,chestplate,armour/chestplate/steadfast.yml
+Armor,steady,Steady,Gives 5% / 10% / 15% knockback resistance.,—,III,👖,leggings,armour/leggings/steady.yml
+Armor,sustenance,Sustenance,"Outside combat, restores one hunger point after 30 seconds of continuous walking. Stopping or sprinting restarts the count. Does nothing at 0 or 20 hunger.",—,I,👖,leggings,armour/leggings/sustenance.yml
+Armor,swiftness,Swiftness,Increases movement speed by 5% / 10% / 15%.,—,III,🥾,boots,armour/boots/swiftness.yml
+Armor,venom_plating,Venom Plating,Enemies that hit you in melee have a 5% / 7.5% / 10% chance to get Poison I for 3 / 4 / 5 seconds.,—,III,🥋,chestplate,armour/chestplate/venom_plating.yml
+Armor,vitality,Vitality,Adds two hearts of maximum health while equipped in the correct slot.,—,I,🪖 🥋 👖 🥾 🪽,"helmet, chestplate, leggings, boots, elytra",armour/shared/vitality.yml
+Armor,water_breathing,Water Breathing,Grants Water Breathing while the helmet is equipped.,—,I,🪖,helmet,armour/helmet/water_breathing.yml
+Weapon,abrasion,Abrasion,Wears down one random piece of the target's armour by 1 / 2 more durability.,—,II,⚔️ 🪓,"sword, axe",mainhand/melee/abrasion.yml
+Weapon,backswing,Backswing,Missing a swing adds 20% / 35% / 50% damage to your next axe hit within 2 seconds (10% / 15% / 20% against players).,—,III,🪓,axe,mainhand/axe/backswing.yml
+Weapon,bane_of_netherspawn,Bane of Netherspawn,Deals 20% more damage to creatures from the Nether.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/bane_of_netherspawn.yml
 Weapon,bleed,Bleed,Has a 5% / 7.5% / 10% chance to inflict repeated physical bleeding.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/bleed.yml
 Weapon,blindness,Blindness,Has a 5% / 7.5% / 10% chance to blind players or disrupt creature targeting.,"Darkness Arrows, Ender Bow",III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/blindness.yml
-Weapon,brightness,Brightness,Deals 20% more direct damage to the Warden while fighting in the Deep Dark.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/brightness.yml
-Weapon,carve,Carve,Deals 25% / 35% / 45% secondary area damage to up to 2 / 3 / 4 nearby targets.,Cleave,III,🪓,axe,mainhand/axe/carve.yml
-Weapon,cleave,Cleave,Deals 40% / 55% / 70% secondary damage to up to 2 / 3 / 4 targets in a frontal arc.,Carve,III,🪓,axe,mainhand/axe/cleave.yml
-Weapon,counterweight,Counterweight,Increases ordinary dealt knockback by 20% / 40% / 60% and resistance by 10% / 20% / 30%.,—,III,🪓,axe,mainhand/axe/counterweight.yml
-Weapon,criticals,Criticals,Adds 10% / 20% / 30% damage to qualifying vanilla critical hits.,—,III,⚔️ 🪓,"sword, axe",mainhand/melee/criticals.yml
-Weapon,cubism,Cubism,"Deals 20% more direct damage to Slimes, Magma Cubes and configured cube mobs.",Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/cubism.yml
+Weapon,brightness,Brightness,Deals 20% more direct damage to every monster in the Deep Dark.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/brightness.yml
+Weapon,carve,Carve,Also deals 25% / 35% / 45% of the damage to up to 2 / 3 / 4 enemies near your target.,Cleave,III,🪓,axe,mainhand/axe/carve.yml
+Weapon,cleave,Cleave,Also deals 40% / 55% / 70% of the damage to up to 2 / 3 / 4 enemies in front of you.,Carve,III,🪓,axe,mainhand/axe/cleave.yml
+Weapon,counterweight,Counterweight,Melee knockback you deal is 20% / 40% / 60% stronger (the upward lift is unchanged). Melee knockback you take is 20% / 40% / 60% weaker (10% / 20% / 30% from players).,—,III,🪓,axe,mainhand/axe/counterweight.yml
+Weapon,criticals,Criticals,Critical hits deal 10% / 20% / 30% more damage.,—,III,⚔️ 🪓,"sword, axe",mainhand/melee/criticals.yml
+Weapon,cubism,Cubism,Deals 50% more damage to Slimes and Magma Cubes.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/cubism.yml
 Weapon,cull,Cull,Deals 15% more direct damage while the target is below 25% maximum health.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/cull.yml
-Weapon,cure,Cure,An otherwise lethal hit has a 20% / 30% / 40% chance to convert an eligible target instead.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/cure.yml
+Weapon,cure,Cure,A killing blow on a Zombie Villager or Zombified Piglin has a 20% / 30% / 40% chance to cure it instead.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/cure.yml
 Weapon,curse_of_death,Curse of Death,Killing another player has a 1% chance to also kill the wielder.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/curse_of_death.yml
-Weapon,decapitator,Decapitator,Eligible defeated entities have a 1% / 2% / 3% chance to drop their head.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/decapitator.yml
-Weapon,decay,Decay,Has a 4% / 7% / 10% chance to apply Wither I for 3 / 4 / 5 seconds.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/decay.yml
+Weapon,decapitator,Decapitator,Enemies you kill have a 1% / 2% / 3% chance to drop their head.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/decapitator.yml
+Weapon,decay,Decay,"Has a 4% / 7% / 10% chance to apply Wither I for 3 / 4 / 5 seconds, with a 25% chance to also apply it to the nearest enemy within 3 blocks.",Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/decay.yml
 Weapon,desperate_strike,Desperate Strike,Adds 10% / 20% / 30% damage to fully charged critical axe hits while below 50% health.,—,III,🪓,axe,mainhand/axe/desperate_strike.yml
-Weapon,dexterity,Dexterity,Increases attack speed by 25% while the exact enchanted weapon is active.,—,I,⚔️ 🪓,"sword, axe",mainhand/melee/dexterity.yml
-Weapon,double_strike,Double Strike,Has a 3% / 5% chance to repeat 100% of the completed original pre-defence hit.,—,II,⚔️ 🪓,"sword, axe",mainhand/melee/double_strike.yml
-Weapon,echo,Echo,Has a 5% / 10% chance to deal 50% of the completed original hit after one second.,—,II,⚔️,sword,mainhand/sword/echo.yml
-Weapon,echo_strike,Echo Strike,"Every third qualifying same-target Jab, Charge, or Lunge-assisted direct spear contact gains 15% / 25% / 35% damage.",—,III,🗡️,spear,mainhand/spear/echo_strike.yml
-Weapon,end_affinity,End Affinity,Deals 20% more direct damage to configured End-origin creatures.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/end_affinity.yml
-Weapon,first_strike,First Strike,Deals 10% / 20% / 30% more direct damage to a target at exactly full ordinary health.,—,III,⚔️ 🪓,"sword, axe",mainhand/melee/first_strike.yml
+Weapon,dexterity,Dexterity,Attacks 25% faster while you hold this weapon.,—,I,⚔️ 🪓,"sword, axe",mainhand/melee/dexterity.yml
+Weapon,double_strike,Double Strike,Has a 3% / 5% chance to hit a second time for the same damage.,—,II,⚔️ 🪓,"sword, axe",mainhand/melee/double_strike.yml
+Weapon,echo,Echo,Has a 5% / 10% chance to hit again one second later for 50% of the damage.,—,II,⚔️,sword,mainhand/sword/echo.yml
+Weapon,echo_strike,Echo Strike,"Every third spear hit on the same target (Jab, Charge or Lunge) deals 15% / 25% / 35% more damage.",—,III,🗡️,spear,mainhand/spear/echo_strike.yml
+Weapon,end_affinity,End Affinity,Deals 20% more damage to creatures from the End.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/end_affinity.yml
+Weapon,first_strike,First Strike,Deals 10% / 20% / 30% more damage to targets at full health.,—,III,⚔️ 🪓,"sword, axe",mainhand/melee/first_strike.yml
 Weapon,frostbite,Frostbite,Has a 5% / 7.5% / 10% chance to apply Slowness I and freezing pressure.,—,III,⚔️ 🪓 🗡️,"sword, axe, spear",mainhand/melee/frostbite.yml
-Weapon,introversion,Introversion,Deals 5% / 10% / 15% more direct damage to genuine enemy players.,—,III,⚔️,sword,mainhand/sword/introversion.yml
+Weapon,introversion,Introversion,Deals 5% / 10% / 15% more damage to other players.,—,III,⚔️,sword,mainhand/sword/introversion.yml
 Weapon,ironclad,Ironclad,"Direct melee kills grant one absorption health, capped at 2 / 3 / 4 health.",—,III,🪓,axe,mainhand/axe/ironclad.yml
-Weapon,kinesis,Kinesis,Deals up to 10% / 15% / 20% more direct damage from genuine self-propelled movement.,—,III,⚔️,sword,mainhand/sword/kinesis.yml
-Weapon,lifesteal,Lifesteal,Has a 12% / 16% / 20% chance to heal 0.5 / 0.75 / 1 health from the original direct hit.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/lifesteal.yml
+Weapon,kinesis,Kinesis,Deals up to 10% / 15% / 20% more damage the faster you are moving.,—,III,⚔️,sword,mainhand/sword/kinesis.yml
+Weapon,lifesteal,Lifesteal,Your hits have a 12% / 16% / 20% chance to heal you for 0.5 / 0.75 / 1 health.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/lifesteal.yml
 Weapon,ninja,Ninja,Deals 10% more direct damage while sneaking.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/ninja.yml
-Weapon,pact_of_the_berserker,Pact of the Berserker,Adds 20% direct axe damage but temporarily reduces effective armour and increases final hostile damage taken.,—,I,🪓,axe,mainhand/axe/pact_of_the_berserker.yml
-Weapon,rage,Rage,Original melee hits have a 5% chance to grant Strength I for 4 seconds or Strength II for 5 seconds.,—,II,⚔️ 🪓 🗡️,"sword, axe, spear",mainhand/melee/rage.yml
+Weapon,pact_of_the_berserker,Pact of the Berserker,"Axe hits deal 20% more damage, but for 3 seconds after each hit, attacks deal 20% more damage to you.",—,I,🪓,axe,mainhand/axe/pact_of_the_berserker.yml
+Weapon,rage,Rage,Melee hits have a 5% chance to give you Strength I for 4 seconds / Strength II for 5 seconds.,—,II,⚔️ 🪓 🗡️,"sword, axe, spear",mainhand/melee/rage.yml
 Weapon,shockwave,Shockwave,Creates a non-damaging radial knockback wave with 3 / 4 block radius.,—,II,⚔️ 🪓,"sword, axe",mainhand/melee/shockwave.yml
-Weapon,stun,Stun,Has a 5% / 7.5% / 10% chance to briefly stun the primary target.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/stun.yml
-Weapon,temper,Temper,Adds uncapped direct damage for each completed half-health point the wielder is missing.,Ender Bow,V,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/temper.yml
-Weapon,thrifty,Thrifty,Eligible creatures have a 1% / 2% / 3% chance to drop their spawn egg.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/thrifty.yml
-Weapon,thunder,Thunder,Has a 3% / 5% / 7% chance to call controlled lightning dealing 3 / 4 / 5 health.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/thunder.yml
+Weapon,stun,Stun,Has a 5% / 7.5% / 10% chance to briefly stun the target.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/stun.yml
+Weapon,temper,Temper,Adds uncapped direct damage: each 1% of your maximum health you are missing gives +0.2% / 0.4% / 0.6% / 0.8% / 1.0% damage.,Ender Bow,V,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/temper.yml
+Weapon,thrifty,Thrifty,Creatures you kill have a 1% / 2% / 3% chance to drop their spawn egg.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/thrifty.yml
+Weapon,thunder,Thunder,Has a 3% / 5% / 7% chance to strike the target with lightning for 3 / 4 / 5 damage.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/thunder.yml
 Weapon,venom,Venom,Has a 5% / 7.5% / 10% chance to apply Poison I for 3 / 4 / 5 seconds.,"Contagion, Ender Bow",III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/venom.yml
-Weapon,venom_cleave,Venom Cleave,Copies a successful Venom application from the primary target to eligible Carve or Cleave targets.,—,I,🪓,axe,mainhand/axe/venom_cleave.yml
-Weapon,village_defender,Village Defender,Deals 20% more direct damage to configured pillagers and raid creatures.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/village_defender.yml
+Weapon,venom_cleave,Venom Cleave,"When Venom poisons your target, enemies hit by Carve or Cleave are poisoned too.",—,I,🪓,axe,mainhand/axe/venom_cleave.yml
+Weapon,village_defender,Village Defender,Deals 20% more damage to pillagers and other raiders.,Ender Bow,I,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/village_defender.yml
 Weapon,weakening,Weakening,Has a 5% / 10% chance to apply Weakness I for 3 / 4 seconds.,Ender Bow,II,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/weakening.yml
-Weapon,wisdom,Wisdom,Increases eligible combat XP by 10% / 20% / 30%.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/wisdom.yml
-Bow,barrage,Barrage,Fires two synthetic child projectiles at 40% damage each with approximately seven degrees of spread.,"Ender Bow, Ghast",I,🏹 🎯,"bow, crossbow",mainhand/ranged/barrage.yml
-Bow,boss_hunter,Boss Hunter,Deals 5% / 10% / 15% more direct projectile damage to configured bosses and elites.,Ender Bow,III,🏹 🎯,"bow, crossbow",mainhand/ranged/boss_hunter.yml
-Bow,conservation,Conservation,Has a 15% / 25% / 35% chance to preserve one eligible ammunition item.,"Ender Bow, Infinity",III,🏹 🎯,"bow, crossbow",mainhand/ranged/conservation.yml
-Bow,crucible,Crucible,A qualifying primary bolt ignites the target for 3 / 4 / 5 seconds.,"Ghast, Dragonfire Arrows",III,🎯,crossbow,mainhand/crossbow/crucible.yml
+Weapon,wisdom,Wisdom,Creatures you kill give 10% / 20% / 30% more vanilla XP.,Ender Bow,III,⚔️ 🪓 🏹 🎯 🗡️ 🔱,"sword, axe, bow, crossbow, spear, trident",mainhand/shared/wisdom.yml
+Bow,barrage,Barrage,"Fires two more projectiles, slightly to the sides, that deal 40% damage each.","Ender Bow, Ghast",I,🏹 🎯,"bow, crossbow",mainhand/ranged/barrage.yml
+Bow,boss_hunter,Boss Hunter,Deals 5% / 10% / 15% more projectile damage to bosses and elites.,Ender Bow,III,🏹 🎯,"bow, crossbow",mainhand/ranged/boss_hunter.yml
+Bow,conservation,Conservation,Has a 15% / 25% / 35% chance not to use up ammunition.,"Ender Bow, Infinity",III,🏹 🎯,"bow, crossbow",mainhand/ranged/conservation.yml
+Bow,crucible,Crucible,Your bolts set the target on fire for 3 / 4 / 5 seconds.,"Ghast, Dragonfire Arrows",III,🎯,crossbow,mainhand/crossbow/crucible.yml
 Bow,darkness_arrows,Darkness Arrows,Has a 10% / 15% / 20% chance to apply Darkness for 2 / 3 / 4 seconds.,"Blindness, Ender Bow",III,🏹 🎯,"bow, crossbow",mainhand/ranged/darkness_arrows.yml
 Bow,dragonfire_arrows,Dragonfire Arrows,Has a 4% / 7% / 10% chance to create a temporary damaging Dragonfire area at impact.,"Crucible, Ender Bow, Ghast",III,🏹 🎯,"bow, crossbow",mainhand/ranged/dragonfire_arrows.yml
-Bow,ender_bow,Ender Bow,Replaces the ordinary bow shot with safe Ender Pearl teleportation.,"Bane of Netherspawn, Barrage, Bleed, Blindness, Boss Hunter, Brightness, Conservation, Cubism, Cull, Cure, Curse of Death, Darkness Arrows, Decapitator, Decay, Dragonfire Arrows, End Affinity, Explosive Arrows, Flame, Flare, Ghast, Hover, Infinity, Jumpshot, Lifesteal, Lingering, Longshot, Nightfall, Ninja, Penetration, Plunging Shot, Power, Punch, Skyhunter, Stun, Sureshot, Temper, Thrifty, Thunder, Venom, Village Defender, Weakening, Wisdom",I,🏹,bow,mainhand/bow/ender_bow.yml
-Bow,explosive_arrows,Explosive Arrows,Has a 3% / 5% / 7% chance to create a controlled explosion at impact.,"Ender Bow, Ghast",III,🏹 🎯,"bow, crossbow",mainhand/ranged/explosive_arrows.yml
-Bow,flare,Flare,Places a torch when the projectile impact position is valid and permitted.,Ender Bow,I,🏹,bow,mainhand/bow/flare.yml
-Bow,ghast,Ghast,Consumes a Fire Charge and replaces the shot with a controlled fireball.,"Barrage, Crucible, Dragonfire Arrows, Ender Bow, Explosive Arrows, Flame, Lingering, Multishot, Piercing, Punch",I,🏹 🎯,"bow, crossbow",mainhand/ranged/ghast.yml
-Bow,hamstring,Hamstring,Has a 10% / 15% / 20% chance to slow the target and reduce jumping.,—,III,🎯,crossbow,mainhand/crossbow/hamstring.yml
-Bow,hover,Hover,Has a 5% / 7.5% / 10% chance to apply short Levitation to the primary target.,Ender Bow,III,🏹 🎯,"bow, crossbow",mainhand/ranged/hover.yml
+Bow,ender_bow,Ender Bow,Shoots an Ender Pearl instead of an arrow.,"Bane of Netherspawn, Barrage, Bleed, Blindness, Boss Hunter, Brightness, Conservation, Cubism, Cull, Cure, Curse of Death, Darkness Arrows, Decapitator, Decay, Dragonfire Arrows, End Affinity, Explosive Arrows, Flame, Flare, Ghast, Hover, Infinity, Jumpshot, Lifesteal, Lingering, Longshot, Nightfall, Ninja, Penetration, Plunging Shot, Power, Punch, Skyhunter, Stun, Sureshot, Temper, Thrifty, Thunder, Venom, Village Defender, Weakening, Wisdom",I,🏹,bow,mainhand/bow/ender_bow.yml
+Bow,explosive_arrows,Explosive Arrows,Has a 3% / 5% / 7% chance to explode where it hits.,"Ender Bow, Ghast",III,🏹 🎯,"bow, crossbow",mainhand/ranged/explosive_arrows.yml
+Bow,flare,Flare,"Places a torch where your arrow lands, where a torch fits and you may build.",Ender Bow,I,🏹,bow,mainhand/bow/flare.yml
+Bow,ghast,Ghast,Uses up a Fire Charge to shoot a fireball instead.,"Barrage, Crucible, Dragonfire Arrows, Ender Bow, Explosive Arrows, Flame, Lingering, Multishot, Piercing, Punch",I,🏹 🎯,"bow, crossbow",mainhand/ranged/ghast.yml
+Bow,hamstring,Hamstring,Has a 10% / 15% / 20% chance to apply Slowness I for 2 / 3 / 4 seconds (half as long on players) and cut the target's jump by 40% / 50% / 60%.,—,III,🎯,crossbow,mainhand/crossbow/hamstring.yml
+Bow,hover,Hover,Has a 5% / 7.5% / 10% chance to lift the target into the air for a moment.,Ender Bow,III,🏹 🎯,"bow, crossbow",mainhand/ranged/hover.yml
 Bow,jumpshot,Jumpshot,Deals 10% / 20% / 30% more direct projectile damage while the shooter is airborne.,Ender Bow,III,🏹 🎯,"bow, crossbow",mainhand/ranged/jumpshot.yml
-Bow,lingering,Lingering,Tipped projectiles have a 10% / 20% chance to create a lingering cloud.,"Ender Bow, Ghast",II,🏹 🎯,"bow, crossbow",mainhand/ranged/lingering.yml
+Bow,lingering,Lingering,Tipped projectiles have a 25% / 50% chance to create a lingering cloud. Helpful effects in it reach everyone inside; harmful effects only enemies (10% / 20% against players). In combat a healing cloud shares the wait between thrown Healing potions.,"Ender Bow, Ghast",II,🏹 🎯,"bow, crossbow",mainhand/ranged/lingering.yml
 Bow,longshot,Longshot,Deals up to 10% / 20% / 30% more damage as projectile travel distance increases.,Ender Bow,III,🏹 🎯,"bow, crossbow",mainhand/ranged/longshot.yml
 Bow,nightfall,Nightfall,Deals 10% / 15% / 20% more direct projectile damage at night.,Ender Bow,III,🏹,bow,mainhand/bow/nightfall.yml
-Bow,penetration,Penetration,Ignores 10% / 15% / 20% of the target armour points only.,Ender Bow,III,🏹 🎯 🗡️,"bow, crossbow, spear",mainhand/ranged/penetration.yml
+Bow,penetration,Penetration,Ignores 10% / 15% / 20% of the target's armour points.,Ender Bow,III,🏹 🎯 🗡️,"bow, crossbow, spear",mainhand/ranged/penetration.yml
 Bow,plunging_shot,Plunging Shot,Deals 10% / 15% / 20% more damage to a target at least four blocks below the launch point.,Ender Bow,III,🏹,bow,mainhand/bow/plunging_shot.yml
 Bow,recoil,Recoil,Pushes the shooter backward with 0.30 / 0.45 / 0.60 force once per discharge.,—,III,🎯,crossbow,mainhand/crossbow/recoil.yml
-Bow,skyhunter,Skyhunter,Deals 10% / 15% / 20% more direct damage to genuinely airborne targets.,Ender Bow,III,🏹,bow,mainhand/bow/skyhunter.yml
-Bow,sureshot,Sureshot,Deals 10% / 20% / 30% more direct damage to targets at exactly full ordinary health.,Ender Bow,III,🏹,bow,mainhand/bow/sureshot.yml
+Bow,skyhunter,Skyhunter,Deals 15% / 25% / 35% more damage to targets in the air (10% / 15% / 20% against players).,Ender Bow,III,🏹,bow,mainhand/bow/skyhunter.yml
+Bow,sureshot,Sureshot,Deals 10% / 20% / 30% more damage to targets at full health.,Ender Bow,III,🏹,bow,mainhand/bow/sureshot.yml
 Bow,velocity,Velocity,Increases projectile speed by 15% / 30% / 45% without directly increasing damage.,—,III,🏹 🎯,"bow, crossbow",mainhand/ranged/velocity.yml
-Tool,aftershock,Aftershock,Has an 8% / 12% / 16% chance to break up to 8 / 16 / 24 nearby matching base-terrain blocks.,"Blast Mining, Fissure, Mass Excavate, Motherlode, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/aftershock.yml
-Tool,blast_mining,Blast Mining,Has a 20% / 35% / 50% chance to break an eligible 3x3x3 region.,"Aftershock, Fissure, Mass Excavate, Motherlode, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/blast_mining.yml
+Tool,aftershock,Aftershock,Has an 8% / 12% / 16% chance to also break up to 8 / 16 / 24 nearby blocks of the same natural ground.,"Blast Mining, Fissure, Mass Excavate, Motherlode, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/aftershock.yml
+Tool,blast_mining,Blast Mining,Has a 20% / 35% / 50% chance to break a 3x3x3 area.,"Aftershock, Fissure, Mass Excavate, Motherlode, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/blast_mining.yml
 Tool,canyon_dig,Canyon Dig,Cuts a three-block-wide strip extending 3 / 5 / 7 blocks forward.,"Mass Excavate, Terrain, Trench",III,🪏,shovel,tools/shovel/canyon_dig.yml
-Tool,clay_seeker,Clay Seeker,Each eligible clay block has a 25% / 50% / 75% chance to grant one bonus clay ball.,Silk Touch,III,🪏,shovel,tools/shovel/clay_seeker.yml
-Tool,deep_dive,Deep Dive,Adds 10% / 20% / 30% mining speed at Y -32 and below.,—,III,⛏️,pickaxe,tools/pickaxe/deep_dive.yml
-Tool,delver,Delver,Adds 10% / 20% / 30% mining speed from Y 0 through Y -31.,—,III,⛏️,pickaxe,tools/pickaxe/delver.yml
-Tool,dune_walker,Dune Walker,Grants Speed I / II / III while moving on eligible sand with the shovel in the main hand.,—,III,🪏,shovel,tools/shovel/dune_walker.yml
-Tool,fissure,Fissure,Mines a one-block-wide line extending 4 / 6 / 8 blocks forward.,"Aftershock, Blast Mining, Mass Excavate, Motherlode, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/fissure.yml
-Tool,geode,Geode,Eligible source blocks have a 3% / 6% / 9% chance to grant one Amethyst Shard.,Silk Touch,III,⛏️,pickaxe,tools/pickaxe/geode.yml
-Tool,glass_breaker,Glass Breaker,Rapidly breaks configured glass blocks without generating bonus drops.,—,I,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/glass_breaker.yml
-Tool,haste,Haste,Grants Haste I / II while the exact enchanted tool is held in the main hand.,—,II,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/haste.yml
+Tool,clay_seeker,Clay Seeker,Clay blocks have a 25% / 50% / 75% chance to give one more clay ball.,Silk Touch,III,🪏,shovel,tools/shovel/clay_seeker.yml
+Tool,deep_dive,Deep Dive,Adds 10% / 20% / 30% mining speed while the block you mine is at Y -32 or below. Overworld only.,—,III,⛏️,pickaxe,tools/pickaxe/deep_dive.yml
+Tool,delver,Delver,Adds 10% / 20% / 30% mining speed while the block you mine is from Y 0 down to Y -31. Overworld only.,—,III,⛏️,pickaxe,tools/pickaxe/delver.yml
+Tool,dune_walker,Dune Walker,Gives Speed I / II / III while you walk on sand with this shovel in your main hand.,—,III,🪏,shovel,tools/shovel/dune_walker.yml
+Tool,fissure,Fissure,"Mines a one-block-wide line 4 / 6 / 8 blocks long, counting the block you break.","Aftershock, Blast Mining, Mass Excavate, Motherlode, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/fissure.yml
+Tool,geode,Geode,Ores you mine have a 3% / 6% / 9% chance to give an Amethyst Shard.,Silk Touch,III,⛏️,pickaxe,tools/pickaxe/geode.yml
+Tool,glass_breaker,Glass Breaker,"Breaks glass very fast, without extra drops.",—,I,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/glass_breaker.yml
+Tool,haste,Haste,Gives Haste I / II while you hold this tool in your main hand.,—,II,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/haste.yml
 Tool,mass_excavate,Mass Excavate,Breaks a 3x3 / 5x5 / 7x7 face parallel to the clicked block face.,"Aftershock, Blast Mining, Canyon Dig, Fissure, Motherlode, Quarry, Terrain, Trench, Tunnel Bore, Vein Miner",III,⛏️ 🪏 🌾,"pickaxe, shovel, hoe",tools/patterns/mass_excavate.yml
-Tool,motherlode,Motherlode,Mines up to 16 / 32 / 64 connected mineral-deposit blocks.,"Aftershock, Blast Mining, Fissure, Mass Excavate, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/motherlode.yml
-Tool,nexus_tap,Nexus Tap,Each eligible ore restores 0.5 / 1 / 1.5 health and 1 / 1 / 2 food points.,—,III,⛏️,pickaxe,tools/pickaxe/nexus_tap.yml
-Tool,plow,Plow,Converts a one-block-wide line of 3 / 4 / 5 eligible blocks into farmland.,—,III,🌾,hoe,tools/hoe/plow.yml
-Tool,prospector,Prospector,Grants one bonus ordinary Minecraft XP for each eligible ore mined.,Silk Touch,I,⛏️,pickaxe,tools/pickaxe/prospector.yml
-Tool,prune,Prune,Adds independent bonus-apple and bonus-stick rolls to eligible leaves.,Silk Touch,III,🌾,hoe,tools/hoe/prune.yml
-Tool,quarry,Quarry,Mines a vertical column 3 / 6 / 9 blocks downward.,"Aftershock, Blast Mining, Fissure, Mass Excavate, Motherlode, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/quarry.yml
-Tool,reaper,Reaper,Harvests mature configured crops in a 3x3 / 5x5 / 7x7 area.,—,III,🌾,hoe,tools/hoe/reaper.yml
-Tool,replanter,Replanter,Consumes one valid planting item and replants each successfully harvested crop.,—,I,🌾,hoe,tools/hoe/replanter.yml
-Tool,silk_chest,Silk Chest,Packs a directly broken eligible chest with its contents preserved.,"Curse of Misfortune, Smelter",I,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/silk_chest.yml
-Tool,silk_spawner,Silk Spawner,Gives a 25% chance to recover a directly broken eligible spawner.,"Curse of Misfortune, Smelter",I,⛏️,pickaxe,tools/pickaxe/silk_spawner.yml
-Tool,smelter,Smelter,Automatically smelts configured eligible drops without fuel or furnace XP.,"Silk Touch, Silk Chest, Silk Spawner",I,⛏️,pickaxe,tools/pickaxe/smelter.yml
-Tool,telekinesis,Telekinesis,"Sends eligible block, crop and qualifying enemy drops to the player inventory.",—,I,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/telekinesis.yml
+Tool,motherlode,Motherlode,"Mines up to 4 / 8 / 16 connected blocks of non-ore stone: granite, diorite, andesite, tuff, calcite, dripstone, basalt and blackstone. Vein Miner handles ores.","Aftershock, Blast Mining, Fissure, Mass Excavate, Quarry, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/motherlode.yml
+Tool,nexus_tap,Nexus Tap,"Each ore you mine yourself restores 1 / 1 / 2 food and, outside combat, 0.5 / 1 / 1.5 health (a quarter, half or three quarters of a heart). Ores broken by area enchants restore nothing.",—,III,⛏️,pickaxe,tools/pickaxe/nexus_tap.yml
+Tool,plow,Plow,Tills a line of 3 / 4 / 5 blocks into farmland.,—,III,🌾,hoe,tools/hoe/plow.yml
+Tool,prospector,Prospector,Each ore you mine gives 1 more vanilla XP.,Silk Touch,I,⛏️,pickaxe,tools/pickaxe/prospector.yml
+Tool,prune,Prune,Gives leaves that grew naturally another chance to drop apples and sticks (not leaves a player placed).,Silk Touch,III,🌾,hoe,tools/hoe/prune.yml
+Tool,quarry,Quarry,"Mines a vertical column 3 / 6 / 9 blocks deep, counting the block you break.","Aftershock, Blast Mining, Fissure, Mass Excavate, Motherlode, Tunnel Bore, Vein Miner",III,⛏️,pickaxe,tools/patterns/quarry.yml
+Tool,reaper,Reaper,Harvests fully grown crops in a 3x3 / 5x5 / 7x7 area. Sneak to harvest only the crop you break.,—,III,🌾,hoe,tools/hoe/reaper.yml
+Tool,replanter,Replanter,"Uses up one seed to replant each crop you harvest. Plants that bear fruit again, such as tomatoes, need none.",—,I,🌾,hoe,tools/hoe/replanter.yml
+Tool,silk_chest,Silk Chest,A chest you break drops with everything still inside.,"Curse of Misfortune, Smelter",I,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/silk_chest.yml
+Tool,silk_spawner,Silk Spawner,A spawner you break has a 25% chance to drop itself.,"Curse of Misfortune, Smelter",I,⛏️,pickaxe,tools/pickaxe/silk_spawner.yml
+Tool,smelter,Smelter,"Smelts what you mine, without fuel and without furnace XP.","Silk Touch, Silk Chest, Silk Spawner",I,⛏️,pickaxe,tools/pickaxe/smelter.yml
+Tool,telekinesis,Telekinesis,"Sends drops from blocks, crops and enemies straight to your inventory.",—,I,🪓 ⛏️ 🪏 🌾,"axe, pickaxe, shovel, hoe",tools/shared/telekinesis.yml
 Tool,terrain,Terrain,"Clears a one-block-thick, four-block-high 9 / 7 / 5 / 3 hill-cutting arch.","Canyon Dig, Mass Excavate, Trench",I,🪏,shovel,tools/shovel/terrain.yml
-Tool,treefeller,Treefeller,"Fells a validated tree, up to 128 trunk blocks and 128 associated canopy blocks.",—,I,🪓,axe,tools/axe/treefeller.yml
-Tool,trench,Trench,Mines a one-block-wide column 3 / 5 / 7 blocks downward.,"Canyon Dig, Mass Excavate, Terrain",III,🪏,shovel,tools/shovel/trench.yml
-Tool,tunnel_bore,Tunnel Bore,Mines a 3x3 tunnel extending 1 / 2 / 3 blocks forward.,"Aftershock, Blast Mining, Fissure, Mass Excavate, Motherlode, Quarry, Vein Miner",III,⛏️,pickaxe,tools/patterns/tunnel_bore.yml
+Tool,treefeller,Treefeller,"Cuts down the whole tree, up to 128 logs and 128 leaves.",—,I,🪓,axe,tools/axe/treefeller.yml
+Tool,trench,Trench,"Mines a one-block-wide column 3 / 5 / 7 blocks deep, counting the block you break.","Canyon Dig, Mass Excavate, Terrain",III,🪏,shovel,tools/shovel/trench.yml
+Tool,tunnel_bore,Tunnel Bore,Mines a 3x3 tunnel 1 / 2 / 3 blocks deep (9 / 18 / 27 blocks).,"Aftershock, Blast Mining, Fissure, Mass Excavate, Motherlode, Quarry, Vein Miner",III,⛏️,pickaxe,tools/patterns/tunnel_bore.yml
 Tool,vein_miner,Vein Miner,Mines up to 5 / 8 / 11 connected blocks from the same ore family.,"Aftershock, Blast Mining, Fissure, Mass Excavate, Motherlode, Quarry, Tunnel Bore",III,⛏️,pickaxe,tools/patterns/vein_miner.yml
-Trident,abyssal,Abyssal,A sneak-armed throw teleports the player to a safe position beside the first impact.,Riptide,I,🔱,trident,trident/abyssal.yml
-Trident,contagion,Contagion,A thrown impact has a 5% / 10% chance to create a short Poison I cloud.,"Riptide, Venom",II,🔱,trident,trident/contagion.yml
-Trident,harpooning,Harpooning,"Adds 0.75 direct damage per level to qualifying melee, thrown and Riptide trident hits.",—,V,🔱,trident,trident/harpooning.yml
+Trident,abyssal,Abyssal,Sneak as you throw to teleport to where the trident first hits.,Riptide,I,🔱,trident,trident/abyssal.yml
+Trident,contagion,Contagion,A thrown impact has a 15% / 30% chance (5% / 10% against players) to give Poison I for 3 seconds to up to 6 enemies within 3 blocks of the impact.,"Riptide, Venom",II,🔱,trident,trident/contagion.yml
+Trident,harpooning,Harpooning,"Adds 0.75 damage per level to melee, thrown and Riptide hits.",—,V,🔱,trident,trident/harpooning.yml
 Trident,infernus,Infernus,A directly struck entity is ignited for 3 / 4 / 5 seconds by a thrown trident.,Riptide,III,🔱,trident,trident/infernus.yml
-Trident,leviathan,Leviathan,Deals 5% / 10% / 15% more direct trident damage to configured bosses and elites.,—,III,🔱,trident,trident/leviathan.yml
-Trident,mariner,Mariner,Grants Dolphin’s Grace while submerged with the exact enchanted trident in the main hand.,—,I,🔱,trident,trident/mariner.yml
-Fishing,coral_finder,Coral Finder,A completed item catch has a 5% / 10% / 15% chance to add one configured sea-loot item.,—,III,🎣,fishing_rod,fishing/coral_finder.yml
-Fishing,curse_of_drowned,Curse of Drowned,A completed item catch has a 5% chance to be replaced by one normal Drowned.,—,I,🎣,fishing_rod,fishing/curse_of_drowned.yml
-Fishing,double_catch,Double Catch,A completed eligible item catch has a 10% / 15% / 20% chance to create an identical duplicate.,—,III,🎣,fishing_rod,fishing/double_catch.yml
-Fishing,mariners_wrath,Mariner’s Wrath,"During genuine rain or thunder, reduces fishing wait time by 15% / 25% / 35%.",—,III,🎣,fishing_rod,fishing/mariners_wrath.yml
+Trident,leviathan,Leviathan,Deals 5% / 10% / 15% more trident damage to bosses and elites.,—,III,🔱,trident,trident/leviathan.yml
+Trident,mariner,Mariner,Gives Dolphin’s Grace while you are underwater with this trident in your main hand.,—,I,🔱,trident,trident/mariner.yml
+Fishing,coral_finder,Coral Finder,"Each item you catch has a 5% / 10% / 15% chance to bring something else from the sea, such as coral or prismarine.",—,III,🎣,fishing_rod,fishing/coral_finder.yml
+Fishing,curse_of_drowned,Curse of Drowned,Each item you catch has a 5% chance to be a Drowned instead.,—,I,🎣,fishing_rod,fishing/curse_of_drowned.yml
+Fishing,double_catch,Double Catch,"Has a 10% / 15% / 20% chance to catch two instead of one (not enchanted gear, books, name tags or saddles).",—,III,🎣,fishing_rod,fishing/double_catch.yml
+Fishing,mariners_wrath,Mariner’s Wrath,"In rain or thunder, fish bite 15% / 25% / 35% sooner (never under 5 seconds). In thunder, 10% of catches come with a harmless flash of lightning.",—,III,🎣,fishing_rod,fishing/mariners_wrath.yml
 Fishing,river_master,River Master,Increases bobber launch velocity by 25% / 50% / 75%.,—,III,🎣,fishing_rod,fishing/river_master.yml
-Fishing,seasoned_angler,Seasoned Angler,Increases ordinary Minecraft XP from a successful item catch by 10% / 20% / 30%.,—,III,🎣,fishing_rod,fishing/seasoned_angler.yml
-Fishing,survivalist,Survivalist,Automatically converts explicitly approved caught raw fish into their cooked forms.,—,I,🎣,fishing_rod,fishing/survivalist.yml
-Shield,blast_ward,Blast Ward,Reduces qualifying blocked explosion damage by 15% / 20% / 25%.,—,III,🛡️,shield,offhand/shield/blast_ward.yml
+Fishing,seasoned_angler,Seasoned Angler,Gives 10% / 20% / 30% more vanilla XP from each item you catch.,—,III,🎣,fishing_rod,fishing/seasoned_angler.yml
+Fishing,survivalist,Survivalist,Cooks the raw fish you catch.,—,I,🎣,fishing_rod,fishing/survivalist.yml
+Shield,blast_ward,Blast Ward,Reduces the damage of explosions you block by 15% / 20% / 25%.,—,III,🛡️,shield,offhand/shield/blast_ward.yml
 Shield,sentinel,Sentinel,Adds 3 / 4 / 5 effective armour while stationary and actively blocking.,—,III,🛡️,shield,offhand/shield/sentinel.yml
 Shield,stagger,Stagger,A blocked direct melee attack has a 10% / 15% / 20% chance to slow the attacker.,—,III,🛡️,shield,offhand/shield/stagger.yml
-Shield,steady_guard,Steady Guard,Reduces residual damage from a successfully blocked attack by 5% / 10% / 15%.,—,III,🛡️,shield,offhand/shield/steady_guard.yml
-Elytra,aero_shield,Aero Shield,Reduces qualifying incoming damage by 10% / 15% / 20% while genuinely gliding.,—,III,🪽,elytra,elytra/aero_shield.yml
-Elytra,air_cushion,Air Cushion,Reduces qualifying landing damage after genuine elytra flight by 20% / 35% / 50%.,—,III,🪽,elytra,elytra/air_cushion.yml
-Elytra,gale_strike,Gale Strike,A sufficiently fast landing creates a four-block-radius shockwave dealing 4 / 6 / 8 secondary damage.,—,III,🪽,elytra,elytra/gale_strike.yml
-Elytra,rocket_saver,Rocket Saver,Has a 20% / 40% / 60% chance not to consume a firework used for genuine elytra propulsion.,—,III,🪽,elytra,elytra/rocket_saver.yml
+Shield,steady_guard,Steady Guard,Reduces the damage that still gets through your shield by 5% / 10% / 15%.,—,III,🛡️,shield,offhand/shield/steady_guard.yml
+Elytra,aero_shield,Aero Shield,Reduces damage by 10% / 15% / 20% while you glide.,—,III,🪽,elytra,elytra/aero_shield.yml
+Elytra,air_cushion,Air Cushion,Reduces landing damage after a glide by 20% / 35% / 50%.,—,III,🪽,elytra,elytra/air_cushion.yml
+Elytra,gale_strike,Gale Strike,Landing fast makes a shockwave that deals 4 / 6 / 8 damage to enemies within 4 blocks.,—,III,🪽,elytra,elytra/gale_strike.yml
+Elytra,rocket_saver,Rocket Saver,Has a 20% / 40% / 60% chance not to use up a firework rocket while you glide.,—,III,🪽,elytra,elytra/rocket_saver.yml
 Universal,curse_of_breaking,Curse of Breaking,Has a 10% / 20% / 30% chance to consume 1 / 2 / 3 additional durability when the item loses durability.,Unbreaking,III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/curse_of_breaking.yml
 Universal,curse_of_fragility,Curse of Fragility,Prevents the item from being used in an anvil or grindstone.,—,I,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/curse_of_fragility.yml
-Universal,curse_of_mediocrity,Curse of Mediocrity,Has a 15% / 30% / 45% chance to remove all enchantments from eligible block or creature item drops.,—,III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/curse_of_mediocrity.yml
-Universal,curse_of_misfortune,Curse of Misfortune,Has a 7% / 14% / 21% chance for an eligible block or creature to produce no item drops or XP.,"Fortune, Looting, Silk Chest, Silk Spawner",III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/curse_of_misfortune.yml
+Universal,curse_of_mediocrity,Curse of Mediocrity,Items dropped by blocks you break and creatures you kill have a 15% / 30% / 45% chance to lose all enchantments.,—,III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🔱 🏹 🎯 ✂️ 🔨,"pickaxe, axe, hoe, shovel, sword, spear, trident, bow, crossbow, shears, mace",global/curse_of_mediocrity.yml
+Universal,curse_of_misfortune,Curse of Misfortune,Blocks you break and creatures you kill have a 7% / 14% / 21% chance to give no items and no XP.,"Fortune, Looting, Silk Chest, Silk Spawner",III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🔱 🏹 🎯 ✂️ 🔨,"pickaxe, axe, hoe, shovel, sword, spear, trident, bow, crossbow, shears, mace",global/curse_of_misfortune.yml
 Universal,rejuvenation,Rejuvenation,Slowly regenerates an average of 0.1 / 0.2 / 0.3 durability per second while the item is actively equipped or held.,Mending,III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/rejuvenation.yml
 Universal,restore,Restore,Has a 25% / 30% / 35% chance to save the item from breaking and restore it to 20% / 25% / 30% remaining durability. It is not consumed and may activate repeatedly.,—,III,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/restore.yml
-Universal,soulbound,Soulbound,Keeps the exact item with its owner when they die.,Curse of Vanishing,I,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace",global/soulbound.yml
+Universal,soulbound,Soulbound,You keep this item when you die.,Curse of Vanishing,I,⛏️ 🪓 🌾 🪏 ⚔️ 🗡️ 🪖 🥋 👖 🥾 🔱 🏹 🎯 ✂️ 🖌️ 🛡️ 🎣 🔥 🪽 🔨 🎒,"pickaxe, axe, hoe, shovel, sword, spear, helmet, chestplate, leggings, boots, trident, bow, crossbow, shears, brush, shield, fishing_rod, flint_and_steel, elytra, mace, backpack",global/soulbound.yml
+Backpack,deep_pockets,Deep Pockets,Adds a row of storage to a backpack for each level.,—,IV,🎒,backpack,backpack/deep_pockets.yml
+Backpack,overflow,Overflow,Items your inventory has no room for go into the backpack you wear.,—,I,🎒,backpack,backpack/overflow.yml
+Backpack,restock,Restock,Refills your hand from the backpack you wear when a stack runs out.,—,I,🎒,backpack,backpack/restock.yml

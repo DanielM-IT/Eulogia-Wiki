@@ -64,6 +64,42 @@ extra_css:
 nav:
   - Home: index.md
 
+  - Getting Started:
+      - First Steps: start/index.md
+      - The World and PvP: start/world.md
+      - Claims: start/claims.md
+      - Homes and Travel: start/travel.md
+      - Downed, Death and Graves: start/death.md
+      - Seasons and Weather: start/seasons.md
+      - Screen and Settings: start/screen.md
+
+  - Adventure:
+      - Classes: adventure/classes.md
+      - Gear and Equipment: adventure/gear.md
+      - Parties: adventure/parties.md
+      - Dungeons: adventure/dungeons.md
+      - Bosses: catalogues/bosses.md
+      - Monsters: adventure/monsters.md
+      - Places to Find: adventure/places.md
+
+  - Skills and Crafts:
+      - Skills: skills/skills.md
+      - Farming: skills/farming.md
+      - Cooking: skills/cooking.md
+      - Fishing: skills/fishing.md
+      - Wildlife: skills/wildlife.md
+      - Pets: skills/pets.md
+      - Stations, Ores and Fossils: skills/crafting.md
+      - Ships: skills/ships.md
+
+  - Money and Rewards:
+      - Professions: economy/professions.md
+      - The Market and Trading: economy/trading.md
+      - Quests and Daily Tasks: economy/quests.md
+      - Battle Pass: economy/battle-pass.md
+      - Collections: economy/collections.md
+      - Events: economy/events.md
+
   - Enchantments:
       - Overview: enchantments/index.md
       - Complete Enchantment List: enchantments/list.md
@@ -98,16 +134,24 @@ nav:
 
       - Fishing Rod: enchantments/items/fishing-rod.md
       - Shield: enchantments/items/shield.md
+      - Backpack: enchantments/items/backpack.md
 
-  - Mechanics:
-      - Overview: mechanics/index.md
-      - Five-Enchant Limit: mechanics/five-enchant-limit.md
-      - Conflicts: mechanics/conflicts.md
-      - Prerequisites: mechanics/prerequisites.md
-      - Enchanted Books: mechanics/enchanted-books.md
+      - Enchantment Rules:
+          - Overview: mechanics/index.md
+          - Five-Enchant Limit: mechanics/five-enchant-limit.md
+          - Conflicts: mechanics/conflicts.md
+          - Prerequisites: mechanics/prerequisites.md
+          - Enchanted Books: mechanics/enchanted-books.md
+
+  - Catalogues:
+      - Overview: catalogues/index.md
+      - Creatures: catalogues/creatures.md
+      - Pets: catalogues/pets.md
+      - Fish: catalogues/fish.md
+      - Cooking Recipes: catalogues/cooking.md
+      - Crafting Recipes: catalogues/recipes.md
+      - Skill List: catalogues/skills.md
+      - Collection List: catalogues/collections.md
 
   - Commands:
       - Command Reference: commands/index.md
-
-  - Administration:
-      - Administrator Guide: administration/index.md

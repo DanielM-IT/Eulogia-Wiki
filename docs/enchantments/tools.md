@@ -36,13 +36,13 @@ Choose a tool to see every enchantment compatible with it.
 
 -   **Brush**
 
-    **7 compatible enchantments**
+    **5 compatible enchantments**
 
     [:octicons-arrow-right-24: View Brush enchantments](items/brush.md)
 
 -   **Flint and Steel**
 
-    **7 compatible enchantments**
+    **5 compatible enchantments**
 
     [:octicons-arrow-right-24: View Flint and Steel enchantments](items/flint-and-steel.md)
 

@@ -1,10 +1,10 @@
-﻿# Game Mechanics
+# Enchantment Rules
 
-This section explains the rules governing Eulogia's custom systems.
+How Eulogia's custom enchantments work together.
 
-## Enchantment mechanics
+- [Five-Enchant Limit](five-enchant-limit.md): how many fit on one item
+- [Conflicts](conflicts.md): which ones can't share an item
+- [Prerequisites](prerequisites.md): the ones that need something first
+- [Enchanted Books](enchanted-books.md): where to find them, how to merge and collect them
 
-- [Five-Enchant Limit](five-enchant-limit.md)
-- [Enchantment Conflicts](conflicts.md)
-- [Prerequisites](prerequisites.md)
-- [Enchanted Books](enchanted-books.md)
+To look one up in game, use `/enchantinfo`, or `/ecoenchants` for the whole list.

@@ -1,0 +1,47 @@
+Station,Dish,Cooking level,Ingredients
+Chopping board,Blue Fan Salad,0,Blue Fan
+Chopping board,Diced Vegetables,0,Onion or Eggplant or Carrot or Potato
+Chopping board,Fish Fillet,0,Raw Anglerfish or Raw Betta or Raw Catfish or Raw Eel or Raw Koi or Raw Manta Ray or Raw Piranha or Raw Rainbow Fish or Raw Sardine or Raw Tetra or Raw Trout or Cod or Salmon
+Chopping board,Tomato Salad,0,Tomato
+Fermentation barrel,Corn Beer,10,3 × Corn + Wheat
+Fermentation barrel,Spruce Beer,10,3 × Spruce Sap + Wheat
+Fermentation barrel,Birch Wine,11,3 × Birch Sap + Sugar
+Fermentation barrel,Cherry Wine,11,3 × Cherry + Sugar
+Fermentation barrel,Plum Wine,11,3 × Plum + Sugar
+Fermentation barrel,Honey Mead,12,3 × Honey Bottle + Orange
+Fermentation barrel,Pineapple Cider,12,3 × Pineapple + Sugar
+Fermentation barrel,Cinder Fig Wine,13,3 × Cinder Fig + Sugar
+Grinder,Chilli Powder,0,Chilli
+Grinder,Corn Flour,0,Corn
+Grinder,Golden Flour,0,Golden Grain
+Grinder,Wheat Flour,0,Wheat
+Juicer,Lemon Juice,5,Lemon + Glass Bottle
+Juicer,Orange Juice,5,Orange + Glass Bottle
+Juicer,Cherry Juice,6,Cherry + Glass Bottle
+Juicer,Plum Juice,6,Plum + Glass Bottle
+Juicer,Mango Juice,7,Mango + Glass Bottle
+Juicer,Pineapple Juice,7,Pineapple + Glass Bottle
+Juicer,Cinder Fig Juice,8,Cinder Fig + Glass Bottle
+Oven,Baked Banana,7,Banana
+Oven,Corn Bread,7,Corn Flour
+Oven,Golden Bread,7,Golden Flour
+Oven,Roast Venison,8,Venison
+Oven,Stuffed Eggplant,8,Eggplant
+Oven,Cherry Pie,9,Cherry Pie Dough
+Oven,Cheese Tart,10,Cheese Tart Dough
+Steamer,Steamed Corn,3,Corn
+Steamer,Steamed Gloam Reed,3,Gloam Reed
+Steamer,Fish Parcels,4,Fish Fillet
+Steamer,Steamed Shellfish,5,Raw Shellfish
+Steamer,Steamed Lobster,8,Raw Lobster
+Wok,Vegetable Medley,0,Tomato + Eggplant + Corn
+Wok,Fisherman's Fry,1,Fish Fillet + Diced Vegetables
+Wok,Golden Frog Legs,2,Frog Legs + Onion
+Wok,Chilli Shrimp,4,"Raw Shrimp + Onion + one of: Chilli, Chilli Powder"
+Wok,Fried Ash Morels,5,Ash Morel + Rift Bulb
+Wok,Pineapple Poultry,6,"Pineapple + one of: Chicken, Large Poultry, Medium Poultry, Small Poultry"
+Wok,Venison Stir-Fry,6,"Venison + Onion + one of: Chilli, Chilli Powder"
+Wok,Octopus and Tomato,7,Raw Octopus + Tomato
+Wok,Nether Pork,8,Porkchop + Blister Pod + Warped Fern
+Wok,Hunter's Hash,9,"Potato + Onion + one of: Large Prehistoric Meat, Medium Prehistoric Meat, Small Prehistoric Meat"
+Wok,Nether Curry,10,Blister Pod + Rift Bulb + Warped Fern

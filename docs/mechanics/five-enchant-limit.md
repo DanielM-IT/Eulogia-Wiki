@@ -1,17 +1,7 @@
-﻿# Five-Enchant Limit
+# Five-Enchant Limit
 
-Each eligible item may contain no more than **five Eulogia custom enchantments**.
+An item can hold up to **five Eulogia custom enchantments**. Curses count. Minecraft's own enchantments don't, so an item can have all of those as well.
 
-The limit includes:
+An anvil won't add a sixth. Pick the five that suit the item best: the [item pages](../enchantments/index.md) show everything each item can take.
 
-- shared enchantments;
-- item-specific enchantments;
-- armour-wide enchantments;
-- global enchantments;
-- custom curses.
-
-Vanilla enchantments do not consume Eulogia custom-enchantment slots.
-
-## Invalid items
-
-Items that exceed the custom-enchantment limit must not silently function as normal items. Administrator tools can inspect and explicitly repair invalid combinations.
+Gear you find in chests has up to three custom enchantments, which leaves you room for more.

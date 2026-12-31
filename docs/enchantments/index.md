@@ -1,10 +1,10 @@
 # Custom Enchantments
 
-Eulogia contains **160 validated custom enchantments**.
+Eulogia contains **163 validated custom enchantments**.
 
 ## Browse the catalogue
 
-The [Complete Enchantment List](list.md) shows all 160 enchantments and their compatible equipment.
+The [Complete Enchantment List](list.md) shows all 163 enchantments and their compatible equipment.
 
 ## Browse by item
 
@@ -15,6 +15,7 @@ For equipment building, use the item-specific pages. Each page contains only enc
 - [Tools](tools.md)
 - [Fishing Rod](items/fishing-rod.md)
 - [Shield](items/shield.md)
+- [Backpack](items/backpack.md)
 
 !!! info "Custom-enchantment limit"
     An eligible item may contain no more than five Eulogia custom enchantments. Vanilla enchantments do not consume those five custom-enchantment slots.

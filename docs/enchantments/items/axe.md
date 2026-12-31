@@ -6,55 +6,55 @@ Every enchantment on this page can be applied to **Axe** equipment, so the compa
 
 | Name | Summary | Max Level | Incompatible With |
 |---|---|:---:|---|
-| **Abrasion** | Damages one random eligible armour piece by 1 / 2 additional durability. | II | — |
-| **Backswing** | A qualifying missed swing stores 10% / 15% / 20% bonus damage for the next axe hit within two seconds. | III | — |
-| **Bane of Netherspawn** | Deals 20% more direct damage to configured Nether-origin creatures. | I | Ender Bow |
+| **Abrasion** | Wears down one random piece of the target's armour by 1 / 2 more durability. | II | — |
+| **Backswing** | Missing a swing adds 20% / 35% / 50% damage to your next axe hit within 2 seconds (10% / 15% / 20% against players). | III | — |
+| **Bane of Netherspawn** | Deals 20% more damage to creatures from the Nether. | I | Ender Bow |
 | **Bleed** | Has a 5% / 7.5% / 10% chance to inflict repeated physical bleeding. | III | Ender Bow |
 | **Blindness** | Has a 5% / 7.5% / 10% chance to blind players or disrupt creature targeting. | III | Darkness Arrows, Ender Bow |
-| **Brightness** | Deals 20% more direct damage to the Warden while fighting in the Deep Dark. | I | Ender Bow |
-| **Carve** | Deals 25% / 35% / 45% secondary area damage to up to 2 / 3 / 4 nearby targets. | III | Cleave |
-| **Cleave** | Deals 40% / 55% / 70% secondary damage to up to 2 / 3 / 4 targets in a frontal arc. | III | Carve |
-| **Counterweight** | Increases ordinary dealt knockback by 20% / 40% / 60% and resistance by 10% / 20% / 30%. | III | — |
-| **Criticals** | Adds 10% / 20% / 30% damage to qualifying vanilla critical hits. | III | — |
-| **Cubism** | Deals 20% more direct damage to Slimes, Magma Cubes and configured cube mobs. | I | Ender Bow |
+| **Brightness** | Deals 20% more direct damage to every monster in the Deep Dark. | I | Ender Bow |
+| **Carve** | Also deals 25% / 35% / 45% of the damage to up to 2 / 3 / 4 enemies near your target. | III | Cleave |
+| **Cleave** | Also deals 40% / 55% / 70% of the damage to up to 2 / 3 / 4 enemies in front of you. | III | Carve |
+| **Counterweight** | Melee knockback you deal is 20% / 40% / 60% stronger (the upward lift is unchanged). Melee knockback you take is 20% / 40% / 60% weaker (10% / 20% / 30% from players). | III | — |
+| **Criticals** | Critical hits deal 10% / 20% / 30% more damage. | III | — |
+| **Cubism** | Deals 50% more damage to Slimes and Magma Cubes. | I | Ender Bow |
 | **Cull** | Deals 15% more direct damage while the target is below 25% maximum health. | I | Ender Bow |
-| **Cure** | An otherwise lethal hit has a 20% / 30% / 40% chance to convert an eligible target instead. | III | Ender Bow |
+| **Cure** | A killing blow on a Zombie Villager or Zombified Piglin has a 20% / 30% / 40% chance to cure it instead. | III | Ender Bow |
 | **Curse of Breaking** | Has a 10% / 20% / 30% chance to consume 1 / 2 / 3 additional durability when the item loses durability. | III | Unbreaking |
 | **Curse of Death** | Killing another player has a 1% chance to also kill the wielder. | I | Ender Bow |
 | **Curse of Fragility** | Prevents the item from being used in an anvil or grindstone. | I | — |
-| **Curse of Mediocrity** | Has a 15% / 30% / 45% chance to remove all enchantments from eligible block or creature item drops. | III | — |
-| **Curse of Misfortune** | Has a 7% / 14% / 21% chance for an eligible block or creature to produce no item drops or XP. | III | Fortune, Looting, Silk Chest, Silk Spawner |
-| **Decapitator** | Eligible defeated entities have a 1% / 2% / 3% chance to drop their head. | III | Ender Bow |
-| **Decay** | Has a 4% / 7% / 10% chance to apply Wither I for 3 / 4 / 5 seconds. | III | Ender Bow |
+| **Curse of Mediocrity** | Items dropped by blocks you break and creatures you kill have a 15% / 30% / 45% chance to lose all enchantments. | III | — |
+| **Curse of Misfortune** | Blocks you break and creatures you kill have a 7% / 14% / 21% chance to give no items and no XP. | III | Fortune, Looting, Silk Chest, Silk Spawner |
+| **Decapitator** | Enemies you kill have a 1% / 2% / 3% chance to drop their head. | III | Ender Bow |
+| **Decay** | Has a 4% / 7% / 10% chance to apply Wither I for 3 / 4 / 5 seconds, with a 25% chance to also apply it to the nearest enemy within 3 blocks. | III | Ender Bow |
 | **Desperate Strike** | Adds 10% / 20% / 30% damage to fully charged critical axe hits while below 50% health. | III | — |
-| **Dexterity** | Increases attack speed by 25% while the exact enchanted weapon is active. | I | — |
-| **Double Strike** | Has a 3% / 5% chance to repeat 100% of the completed original pre-defence hit. | II | — |
-| **End Affinity** | Deals 20% more direct damage to configured End-origin creatures. | I | Ender Bow |
-| **First Strike** | Deals 10% / 20% / 30% more direct damage to a target at exactly full ordinary health. | III | — |
+| **Dexterity** | Attacks 25% faster while you hold this weapon. | I | — |
+| **Double Strike** | Has a 3% / 5% chance to hit a second time for the same damage. | II | — |
+| **End Affinity** | Deals 20% more damage to creatures from the End. | I | Ender Bow |
+| **First Strike** | Deals 10% / 20% / 30% more damage to targets at full health. | III | — |
 | **Frostbite** | Has a 5% / 7.5% / 10% chance to apply Slowness I and freezing pressure. | III | — |
-| **Glass Breaker** | Rapidly breaks configured glass blocks without generating bonus drops. | I | — |
-| **Haste** | Grants Haste I / II while the exact enchanted tool is held in the main hand. | II | — |
+| **Glass Breaker** | Breaks glass very fast, without extra drops. | I | — |
+| **Haste** | Gives Haste I / II while you hold this tool in your main hand. | II | — |
 | **Ironclad** | Direct melee kills grant one absorption health, capped at 2 / 3 / 4 health. | III | — |
-| **Lifesteal** | Has a 12% / 16% / 20% chance to heal 0.5 / 0.75 / 1 health from the original direct hit. | III | Ender Bow |
+| **Lifesteal** | Your hits have a 12% / 16% / 20% chance to heal you for 0.5 / 0.75 / 1 health. | III | Ender Bow |
 | **Ninja** | Deals 10% more direct damage while sneaking. | I | Ender Bow |
-| **Pact of the Berserker** | Adds 20% direct axe damage but temporarily reduces effective armour and increases final hostile damage taken. | I | — |
-| **Rage** | Original melee hits have a 5% chance to grant Strength I for 4 seconds or Strength II for 5 seconds. | II | — |
+| **Pact of the Berserker** | Axe hits deal 20% more damage, but for 3 seconds after each hit, attacks deal 20% more damage to you. | I | — |
+| **Rage** | Melee hits have a 5% chance to give you Strength I for 4 seconds / Strength II for 5 seconds. | II | — |
 | **Rejuvenation** | Slowly regenerates an average of 0.1 / 0.2 / 0.3 durability per second while the item is actively equipped or held. | III | Mending |
 | **Restore** | Has a 25% / 30% / 35% chance to save the item from breaking and restore it to 20% / 25% / 30% remaining durability. It is not consumed and may activate repeatedly. | III | — |
 | **Shockwave** | Creates a non-damaging radial knockback wave with 3 / 4 block radius. | II | — |
-| **Silk Chest** | Packs a directly broken eligible chest with its contents preserved. | I | Curse of Misfortune, Smelter |
-| **Soulbound** | Keeps the exact item with its owner when they die. | I | Curse of Vanishing |
-| **Stun** | Has a 5% / 7.5% / 10% chance to briefly stun the primary target. | III | Ender Bow |
-| **Telekinesis** | Sends eligible block, crop and qualifying enemy drops to the player inventory. | I | — |
-| **Temper** | Adds uncapped direct damage for each completed half-health point the wielder is missing. | V | Ender Bow |
-| **Thrifty** | Eligible creatures have a 1% / 2% / 3% chance to drop their spawn egg. | III | Ender Bow |
-| **Thunder** | Has a 3% / 5% / 7% chance to call controlled lightning dealing 3 / 4 / 5 health. | III | Ender Bow |
-| **Treefeller** | Fells a validated tree, up to 128 trunk blocks and 128 associated canopy blocks. | I | — |
+| **Silk Chest** | A chest you break drops with everything still inside. | I | Curse of Misfortune, Smelter |
+| **Soulbound** | You keep this item when you die. | I | Curse of Vanishing |
+| **Stun** | Has a 5% / 7.5% / 10% chance to briefly stun the target. | III | Ender Bow |
+| **Telekinesis** | Sends drops from blocks, crops and enemies straight to your inventory. | I | — |
+| **Temper** | Adds uncapped direct damage: each 1% of your maximum health you are missing gives +0.2% / 0.4% / 0.6% / 0.8% / 1.0% damage. | V | Ender Bow |
+| **Thrifty** | Creatures you kill have a 1% / 2% / 3% chance to drop their spawn egg. | III | Ender Bow |
+| **Thunder** | Has a 3% / 5% / 7% chance to strike the target with lightning for 3 / 4 / 5 damage. | III | Ender Bow |
+| **Treefeller** | Cuts down the whole tree, up to 128 logs and 128 leaves. | I | — |
 | **Venom** | Has a 5% / 7.5% / 10% chance to apply Poison I for 3 / 4 / 5 seconds. | III | Contagion, Ender Bow |
-| **Venom Cleave** | Copies a successful Venom application from the primary target to eligible Carve or Cleave targets. | I | — |
-| **Village Defender** | Deals 20% more direct damage to configured pillagers and raid creatures. | I | Ender Bow |
+| **Venom Cleave** | When Venom poisons your target, enemies hit by Carve or Cleave are poisoned too. | I | — |
+| **Village Defender** | Deals 20% more damage to pillagers and other raiders. | I | Ender Bow |
 | **Weakening** | Has a 5% / 10% chance to apply Weakness I for 3 / 4 seconds. | II | Ender Bow |
-| **Wisdom** | Increases eligible combat XP by 10% / 20% / 30%. | III | Ender Bow |
+| **Wisdom** | Creatures you kill give 10% / 20% / 30% more vanilla XP. | III | Ender Bow |
 
 ---
 

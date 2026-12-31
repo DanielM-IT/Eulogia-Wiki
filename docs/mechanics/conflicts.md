@@ -1,9 +1,9 @@
-﻿# Enchantment Conflicts
+# Enchantment Conflicts
 
-Some enchantments cannot coexist on the same item.
+Some enchantments can't be on the same item, and an anvil won't combine them.
 
-Conflicts will be shown in each enchantment table under **Incompatible With**.
+The **Incompatible With** column of the [Complete Enchantment List](../enchantments/list.md) shows what each one conflicts with. A dash means it has no conflicts.
 
-## Conflict enforcement
+**Ender Bow** has by far the most: it conflicts with 42 other enchantments, so plan the bow around it.
 
-Conflict validation should apply consistently across direct enchantment commands, enchanted books, anvils, generated loot, and administrator-created items.
+Gear you find in chests never has enchantments that conflict.

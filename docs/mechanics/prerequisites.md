@@ -1,5 +1,9 @@
-﻿# Enchantment Prerequisites
+# Enchantment Prerequisites
 
-Some enchantments may depend on another enchantment, equipment condition, or gameplay state.
+Almost every enchantment works by itself. One needs others on the same item first:
 
-Where relevant, prerequisites will be documented alongside the enchantment.
+| Enchantment | Needs |
+|---|---|
+| **Venom Cleave** | **Venom**, and either **Carve** or **Cleave** |
+
+An anvil refuses Venom Cleave until the item has them, so add it last. All of them count towards the [five-enchant limit](five-enchant-limit.md).

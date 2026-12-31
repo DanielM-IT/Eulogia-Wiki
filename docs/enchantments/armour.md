@@ -6,31 +6,31 @@ Choose an armour item to see every enchantment compatible with it.
 
 -   **Helmet**
 
-    **20 compatible enchantments**
+    **18 compatible enchantments**
 
     [:octicons-arrow-right-24: View Helmet enchantments](items/helmet.md)
 
 -   **Chestplate**
 
-    **24 compatible enchantments**
+    **22 compatible enchantments**
 
     [:octicons-arrow-right-24: View Chestplate enchantments](items/chestplate.md)
 
 -   **Leggings**
 
-    **15 compatible enchantments**
+    **13 compatible enchantments**
 
     [:octicons-arrow-right-24: View Leggings enchantments](items/leggings.md)
 
 -   **Boots**
 
-    **15 compatible enchantments**
+    **13 compatible enchantments**
 
     [:octicons-arrow-right-24: View Boots enchantments](items/boots.md)
 
 -   **Elytra**
 
-    **19 compatible enchantments**
+    **17 compatible enchantments**
 
     [:octicons-arrow-right-24: View Elytra enchantments](items/elytra.md)
 
