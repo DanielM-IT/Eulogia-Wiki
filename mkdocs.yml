@@ -13,7 +13,7 @@ theme:
   palette:
     - scheme: slate
       primary: black
-      accent: light blue
+      accent: light green
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
@@ -57,6 +57,9 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+hooks:
+  - scripts/wiki_look.py
 
 extra_css:
   - stylesheets/extra.css

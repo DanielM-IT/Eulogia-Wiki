@@ -107,3 +107,155 @@
     font-weight: 600;
     white-space: nowrap;
 }
+
+/* ---------- Colour and pictures (scripts/wiki_look.py adds the banner and the row pictures) ---------- */
+
+:root {
+    --c-start: #35b36b;
+    --c-adventure: #e5533d;
+    --c-skills: #e0a92b;
+    --c-economy: #2fae9e;
+    --c-enchant: #9a63f0;
+    --c-lists: #3d8bf0;
+    --c-commands: #7a879b;
+    --sec: #3d8bf0;
+}
+
+.md-content:has(.s-start) { --sec: var(--c-start); }
+.md-content:has(.s-adventure) { --sec: var(--c-adventure); }
+.md-content:has(.s-skills) { --sec: var(--c-skills); }
+.md-content:has(.s-economy) { --sec: var(--c-economy); }
+.md-content:has(.s-enchant) { --sec: var(--c-enchant); }
+.md-content:has(.s-lists) { --sec: var(--c-lists); }
+.md-content:has(.s-commands) { --sec: var(--c-commands); }
+
+/* a thin rainbow of the section colours under the tabs */
+.md-tabs { border-bottom: 0; }
+.md-tabs::after {
+    content: "";
+    display: block;
+    height: 3px;
+    background: linear-gradient(90deg, var(--c-start), var(--c-skills), var(--c-adventure), var(--c-enchant), var(--c-lists), var(--c-economy));
+}
+
+/* banner */
+.md-typeset .hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 6.4rem;
+    margin: 0 0 1.4rem;
+    padding: 0.6rem 1.4rem;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.28), transparent 45%),
+        linear-gradient(120deg, color-mix(in srgb, var(--sec) 92%, #000), color-mix(in srgb, var(--sec) 45%, #14161c));
+}
+.md-typeset .hero h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 1.9rem;
+    line-height: 1.2;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+.md-typeset .hero .hero-icon svg { width: 1.9rem; height: 1.9rem; vertical-align: -0.35rem; }
+.md-typeset .hero .headerlink { color: rgba(255, 255, 255, 0.6); }
+.md-typeset .hero-pics { display: flex; flex-shrink: 0; gap: 0.4rem; margin: 0; }
+.md-typeset .hero-pic {
+    width: 5.4rem;
+    height: 5.4rem;
+    object-fit: contain;
+    filter: drop-shadow(0 5px 7px rgba(0, 0, 0, 0.5));
+}
+@media screen and (max-width: 700px) {
+    .md-typeset .hero { padding: 0.6rem 0.9rem; }
+    .md-typeset .hero h1 { font-size: 1.45rem; }
+    .md-typeset .hero-pic { width: 3.6rem; height: 3.6rem; }
+    .md-typeset .hero-pic:nth-child(n + 2) { display: none; }
+}
+
+/* headings and tables take the section's colour */
+.md-typeset h2 { border-bottom: 2px solid color-mix(in srgb, var(--sec) 70%, transparent); }
+.md-typeset h2::before {
+    content: "";
+    display: inline-block;
+    width: 0.32rem;
+    height: 1.05rem;
+    margin-right: 0.5rem;
+    border-radius: 0.2rem;
+    vertical-align: -0.12rem;
+    background: var(--sec);
+}
+.md-typeset table:not([class]) { border-color: color-mix(in srgb, var(--sec) 45%, transparent); }
+.md-typeset table:not([class]) th {
+    background-color: color-mix(in srgb, var(--sec) 30%, var(--md-default-bg-color));
+    border-bottom: 2px solid var(--sec);
+}
+.md-typeset table:not([class]) tbody tr:nth-child(even) { background-color: color-mix(in srgb, var(--sec) 5%, transparent); }
+.md-typeset table:not([class]) tbody tr:hover { background-color: color-mix(in srgb, var(--sec) 14%, transparent); }
+
+/* pictures and icons beside names */
+.md-typeset .pic {
+    margin: 0 0.5rem 0 0;
+    vertical-align: middle;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35));
+}
+[data-md-color-scheme="slate"] .md-typeset .pic {
+    border-radius: 0.4rem;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.05) 75%);
+    filter: brightness(1.18);
+}
+.md-typeset .row-big { width: 72px; margin-right: 0.5rem; text-align: center; opacity: 0.55; }
+.md-typeset .row-big svg { width: 1.6rem; height: 1.6rem; }
+@media screen and (min-width: 701px) {
+    .md-typeset td:first-child:has(.pic, .row-icon) { white-space: nowrap; }
+}
+.md-typeset .pic-item { width: 34px; height: 34px; }
+.md-typeset .pic-mob { width: 72px; height: 72px; }
+.md-typeset .pic-boss { width: 128px; height: 128px; }
+.md-typeset .row-icon { height: 1.2rem; vertical-align: middle; }
+.md-typeset .row-icon svg { width: 1.2rem; height: 1.2rem; max-height: none; fill: var(--sec); }
+@media screen and (max-width: 700px) {
+    .md-typeset .pic-mob, .md-typeset .pic-boss { display: block; margin: 0 0 0.2rem; }
+    .md-typeset .pic-mob { width: 56px; height: 56px; }
+    .md-typeset .pic-boss { width: 84px; height: 84px; }
+}
+
+/* home page */
+.md-typeset .home-hero {
+    margin: 0 0 1.6rem;
+    padding: 1.6rem 1.6rem 1rem;
+    border-radius: 0.8rem;
+    color: #fff;
+    text-align: center;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(53, 179, 107, 0.75), transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(61, 139, 240, 0.75), transparent 45%),
+        radial-gradient(circle at 50% 110%, rgba(229, 83, 61, 0.7), transparent 55%),
+        linear-gradient(120deg, #2b2352, #16233f);
+}
+.md-typeset .home-hero h1 { margin: 0 0 0.3rem; color: #fff; font-size: 2.6rem; text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5); }
+.md-typeset .home-hero p { margin: 0.4rem 0; font-size: 0.9rem; }
+.md-typeset .home-hero .md-button { margin: 0.3rem; border-color: #fff; color: #fff; }
+.md-typeset .home-hero .md-button--primary { border-color: var(--c-start); background: var(--c-start); }
+.md-typeset .parade { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem; }
+.md-typeset .parade img { width: 7rem; height: 7rem; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.55)); }
+@media screen and (max-width: 700px) {
+    .md-typeset .home-hero h1 { font-size: 1.9rem; }
+    .md-typeset .parade img { width: 4.6rem; height: 4.6rem; }
+}
+.md-typeset .home-cards.grid.cards > ul > li { position: relative; border-top: 4px solid var(--card, var(--sec)); border-radius: 0.5rem; }
+.md-typeset .home-cards.grid.cards > ul > li .twemoji svg { fill: var(--card, var(--sec)); }
+.md-typeset .home-cards.grid.cards > ul > li img { float: right; width: 5rem; height: 5rem; margin-left: 0.6rem; object-fit: contain; }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(1) { --card: var(--c-start); }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(2) { --card: var(--c-adventure); }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(3) { --card: var(--c-skills); }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(4) { --card: var(--c-economy); }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(5) { --card: var(--c-enchant); }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(6) { --card: var(--c-lists); }
+.md-typeset .home-cards.grid.cards > ul > li:nth-child(7) { --card: var(--c-commands); }

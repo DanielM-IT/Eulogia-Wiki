@@ -1,16 +1,33 @@
+<div class="home-hero" markdown>
+
 # Eulogia Wiki
 
-Welcome to the official documentation for the **Eulogia Minecraft server**: a survival world with classes, dungeons, bosses, hundreds of wild creatures and a player-run economy.
+A survival world with classes, dungeons, bosses, hundreds of wild creatures and a player-run economy.
 
-New here? Start with [First Steps](start/index.md).
+<div class="parade" markdown>
+![](assets/pics/bosses_tortus.webp)
+![](assets/pics/bosses_minotaur.webp)
+![](assets/pics/creatures_giraffe.webp)
+![](assets/pics/bosses_kraken.webp)
+![](assets/pics/creatures_peacock.webp)
+![](assets/pics/bosses_void-sovereign.webp)
+![](assets/pics/pets_lush-cubee.webp)
+![](assets/pics/bosses_skog.webp)
+</div>
 
-<div class="grid cards" markdown>
+[:material-compass: First Steps](start/index.md){ .md-button .md-button--primary }
+[:material-paw: Creatures](catalogues/creatures.md){ .md-button }
+[:material-skull-crossbones: Bosses](catalogues/bosses.md){ .md-button }
+
+</div>
+
+<div class="grid cards home-cards" markdown>
 
 -   :material-compass:{ .lg .middle } **Getting Started**
 
     ---
 
-    Your first half hour, the peaceful north and the PvP south, claims, homes and what happens when you die.
+    ![](assets/pics/creatures_deer.webp)Your first half hour, the peaceful north and the PvP south, claims, homes and what happens when you die.
 
     [:octicons-arrow-right-24: First steps](start/index.md)
 
@@ -18,7 +35,7 @@ New here? Start with [First Steps](start/index.md).
 
     ---
 
-    Six classes, thirteen dungeons, world bosses, better gear and the places worth finding.
+    ![](assets/pics/bosses_minotaur.webp)Six classes, thirteen dungeons, world bosses, better gear and the places worth finding.
 
     [:octicons-arrow-right-24: Pick a class](adventure/classes.md)
 
@@ -26,7 +43,7 @@ New here? Start with [First Steps](start/index.md).
 
     ---
 
-    Farming, cooking, fishing, wildlife, pets, crafting stations and your own ship.
+    ![](assets/pics/creatures_honey-bee.webp)Farming, cooking, fishing, wildlife, pets, crafting stations and your own ship.
 
     [:octicons-arrow-right-24: See the skills](skills/skills.md)
 
@@ -34,7 +51,7 @@ New here? Start with [First Steps](start/index.md).
 
     ---
 
-    Professions, The Market, trading, quests, the Battle Pass, collections and events.
+    ![](assets/pics/pets_sleepy-the-otter.webp)Professions, The Market, trading, quests, the Battle Pass, collections and events.
 
     [:octicons-arrow-right-24: Earn money](economy/professions.md)
 
@@ -50,7 +67,7 @@ New here? Start with [First Steps](start/index.md).
 
     ---
 
-    Every creature, boss, pet, fish, dish, recipe, skill and collection.
+    ![](assets/pics/creatures_triceratops.webp)Every creature, boss, pet, fish, dish, recipe, skill and collection.
 
     [:octicons-arrow-right-24: Open the lists](catalogues/index.md)
 
